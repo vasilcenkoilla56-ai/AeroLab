@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <AssemblyName>AeroLab</AssemblyName>
+    <RootNamespace>AeroLab.App</RootNamespace>
+    <!-- запис MP4 через Media Foundation (виклики COM-інтерфейсів за таблицею методів) -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AeroLab.Core\AeroLab.Core.csproj" />
+    <ProjectReference Include="..\AeroLab.Gpu\AeroLab.Gpu.csproj" />
+  </ItemGroup>
+
+</Project>

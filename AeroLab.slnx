@@ -1,0 +1,10 @@
+﻿<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AeroLab.App/AeroLab.App.csproj" />
+    <Project Path="src/AeroLab.Core/AeroLab.Core.csproj" />
+    <Project Path="src/AeroLab.Gpu/AeroLab.Gpu.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AeroLab.Validation/AeroLab.Validation.csproj" />
+  </Folder>
+</Solution>
